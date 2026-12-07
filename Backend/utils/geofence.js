@@ -20,7 +20,7 @@ const calculateDistance = (
         (longitude2 - longitude1) * Math.PI / 180;
 
     const a =
-        Math.sin(deltaLat / 2) *
+        Math.sin(deltaLat / 2) *  // intermediate haversine 
         Math.sin(deltaLat / 2) +
         Math.cos(lat1) *
         Math.cos(lat2) *
@@ -28,7 +28,7 @@ const calculateDistance = (
         Math.sin(deltaLng / 2);
 
     const c =
-        2 * Math.atan2(
+        2 * Math.atan2(          // angular distance
             Math.sqrt(a),
             Math.sqrt(1 - a)
         );

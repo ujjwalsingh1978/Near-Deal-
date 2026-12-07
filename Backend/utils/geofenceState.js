@@ -1,20 +1,13 @@
 const userGeofenceState = new Map();
 
-const isInsideGeofence = (
-    distance,
-    radius
-) => {
+const isInsideGeofence = (distance,radius) => {
 
     return distance <= radius;
 
 };
 
 
-const markUserInside = (
-    userId,
-    storeId,
-    inside
-) => {
+const markUserInside = (userId,storeId,inside) => {
 
     const key =
         `${userId}_${storeId}`;
@@ -33,10 +26,7 @@ const markUserInside = (
 };
 
 
-const markUserOutside = (
-    userId,
-    storeId
-) => {
+const markUserOutside = (userId,storeId) => {
 
     const key =
         `${userId}_${storeId}`;
@@ -49,12 +39,4 @@ const markUserOutside = (
 };
 
 
-module.exports = {
-
-    isInsideGeofence,
-
-    markUserInside,
-
-    markUserOutside
-
-};
+module.exports = {isInsideGeofence,markUserInside,markUserOutside};
